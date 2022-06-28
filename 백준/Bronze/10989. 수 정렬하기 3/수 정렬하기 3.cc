@@ -1,5 +1,4 @@
 #include<stdio.h>
-
 int main(){
     int num[100001]={0}, n;
     scanf("%d",&n);
