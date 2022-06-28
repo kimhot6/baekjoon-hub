@@ -1,8 +1,8 @@
 #include<stdio.h>
 #include<string.h>
 int main() {
-	int n, l, p = 0, h = 0;
-	double num[26], res, tem[101];
+	int n, l, p = 0;
+	double num[26], tem[101];
 	char input[101];
 	scanf("%d", &n);
 	scanf("%s", input);
