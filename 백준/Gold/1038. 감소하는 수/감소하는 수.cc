@@ -12,8 +12,7 @@ int comb(int n, int k) {
 int compare(const void* a, const void* b) {
 	long long n1 = *(long long*)a, n2 = *(long long*)b;
 	if (n1 > n2) return 1;
-	if (n1 < n2) return -1;
-	return 0;
+	return -1;
 }
 int main() {
 	int n, crit = comb(10, 5), p = 10;
@@ -23,9 +22,7 @@ int main() {
 		char tem[11];
 		sprintf(tem, "%lld", num[i]);
 		int l = strlen(tem);
-		if (tem[0] != '9') {
-			for(int j=tem[0]-'0'+1;j<10;j++) num[p++] = num[i] + pow(10, l) * j;
-		}
+		if (tem[0] != '9') for(int j=tem[0]-'0'+1;j<10;j++) num[p++] = num[i] + pow(10, l) * j;
 	}
 	qsort(num, crit, sizeof(long long), compare);
 	scanf("%d", &n);
