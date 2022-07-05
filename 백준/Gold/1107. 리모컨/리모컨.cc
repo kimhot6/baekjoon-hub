@@ -1,7 +1,6 @@
 #include<stdio.h>
 #include<string.h>
 #include<stdbool.h>
-
 int main() {
 	int n, m, res, r1=600000, r2=600000, r3=600000, num[10], a;
 	char s[7];
