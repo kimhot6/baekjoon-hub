@@ -11,7 +11,7 @@ void func(int a, int b, int p) {
 	}
 }
 int main() {
-	int n, crit;
+	int n;
 	scanf("%d%d", &n, &m);
 	func(1, n, m - 1);
 }
