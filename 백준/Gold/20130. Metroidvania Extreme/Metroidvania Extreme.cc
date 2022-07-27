@@ -1,6 +1,6 @@
 #include<stdio.h>
 #include<stdbool.h>
-#define N 1000000
+#define N 100000
 typedef struct {
 	int x;
 	int y;
